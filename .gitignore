@@ -1,0 +1,8 @@
+# Игнорируем мусор HA, но оставляем конфигурации
+config/.storage/
+config/home-assistant.log
+config/home-assistant.log.*
+config/home-assistant_v2.db
+config/home-assistant_v2.db-*
+config/tts/
+config/__pycache__/
